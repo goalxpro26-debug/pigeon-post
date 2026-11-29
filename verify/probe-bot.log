@@ -1,0 +1,13 @@
+PAGEERROR: Failed to execute 'browsingTopics' on 'Document': document.browsingTopics() is deprecated and has been removed.
+boot screen=title
+play level=1 parcel=pending
+bot auto=1
+0s screen=play filled=0 rulea=0 ruleb=0 thresh=14 parcel=pending score=-420 deliverable=0 auto=1
+6s screen=play filled=0 rulea=0 ruleb=0 thresh=14 parcel=hung score=-420 deliverable=0 auto=1
+9s screen=play filled=1 rulea=2 ruleb=5 thresh=14 parcel=hung score=-245 deliverable=0 auto=1
+13s screen=play filled=2 rulea=6 ruleb=9 thresh=14 parcel=hung score=-45 deliverable=0 auto=1
+15s screen=play filled=3 rulea=9 ruleb=13 thresh=14 parcel=hung score=130 deliverable=0 auto=1
+18s screen=play filled=4 rulea=12 ruleb=18 thresh=14 parcel=hung score=380 deliverable=0 auto=1
+21s screen=play filled=5 rulea=14 ruleb=23 thresh=14 parcel=hung score=655 deliverable=1 auto=1
+FINAL: {"screen":"play","level":"1","endless":"0","client":"1","score":"655","rulea":"14","ruleb":"23","thresh":"14","filled":"5","worn":"2,3,4,2,2","parcel":"hung","swap":"0","deliverable":"1","fails":"0","clients":"0","paused":"0","muted":"0","auto":"1","mission":"Dress the client for both rounds","missionok":"1","stars":"3","ruleaname":"Formal","rulebname":"Cool"}
+FINAL: {"screen":"play","level":"1","endless":"0","client":"1","score":"655","rulea":"14","ruleb":"23","thresh":"14","filled":"5","worn":"2,3,4,2,2","parcel":"hung","swap":"0","deliverable":"1","fails":"0","clients":"0","paused":"0","muted":"0","auto":"1","mission":"Dress the client for both rounds","missionok":"1","stars":"3","ruleaname":"Formal","rulebname":"Cool"}
