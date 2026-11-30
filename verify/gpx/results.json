@@ -1,0 +1,287 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"client\":\"0\",\"score\":\"0\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"0\",\"filled\":\"0\",\"worn\":\"\",\"parcel\":\"none\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"\",\"rulebname\":\"\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=501"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"client\":\"0\",\"score\":\"0\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"0\",\"filled\":\"0\",\"worn\":\"\",\"parcel\":\"none\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"\",\"rulebname\":\"\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"6\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"client\":\"0\",\"score\":\"0\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"0\",\"filled\":\"0\",\"worn\":\"\",\"parcel\":\"none\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"\",\"rulebname\":\"\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"pending\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"26\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 1 rules Formal/Cool, threshold 14",
+    "ok": true,
+    "detail": "rules=Formal/Cool thresh=14"
+  },
+  {
+    "name": "parcel pending at level start",
+    "ok": true,
+    "detail": "parcel=pending"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "HANG IT enters swap mode (rail full)",
+    "ok": true,
+    "detail": "swap=1 parcel=pending"
+  },
+  {
+    "name": "swap hangs the parcel garment",
+    "ok": true,
+    "detail": "parcel=hung swap=0"
+  },
+  {
+    "name": "tapping a rail garment dresses the model (filled 0 -> 1)",
+    "ok": true,
+    "detail": "filled=1 worn=2,0,0,0,0"
+  },
+  {
+    "name": "meters move with the worn garment (rulea 2, ruleb 5)",
+    "ok": true,
+    "detail": "rulea=2 ruleb=5"
+  },
+  {
+    "name": "tapping the worn garment takes it off again",
+    "ok": true,
+    "detail": "filled=0 worn=0,0,0,0,0"
+  },
+  {
+    "name": "DELIVER with an empty outfit loses",
+    "ok": true,
+    "detail": "{\"screen\":\"lose\",\"level\":\"1\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"1\",\"ovl\":\"1\",\"picks\":\"26\",\"endp\":\"-\",\"dbg\":\"fire:lose\"}"
+  },
+  {
+    "name": "TRY AGAIN restarts level 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"pending\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"26\",\"endp\":\"-\",\"dbg\":\"hit:25,ovl:true\"}"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"24\",\"endp\":\"-\",\"dbg\":\"hit:25,ovl:true\"}"
+  },
+  {
+    "name": "level 1 won by autoplay",
+    "ok": true,
+    "detail": "score=655 rulea=14 ruleb=23 worn=2,3,4,2,2 missionok=1 stars=3"
+  },
+  {
+    "name": "level 1 score above 400",
+    "ok": true,
+    "detail": "score=655"
+  },
+  {
+    "name": "level 1 mission reported complete",
+    "ok": true,
+    "detail": "mission=Dress the client for both rounds missionok=1"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2",
+    "ok": true,
+    "detail": "level=2 thresh=14"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L1->L2)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "MENU returns to title (from level 2)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-45\",\"rulea\":\"7\",\"ruleb\":\"8\",\"thresh\":\"14\",\"filled\":\"2\",\"worn\":\"3,4,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Beat BOTH rules by 3 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Rainproof\",\"rulebname\":\"Neat\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-45\",\"rulea\":\"7\",\"ruleb\":\"8\",\"thresh\":\"14\",\"filled\":\"2\",\"worn\":\"3,4,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Beat BOTH rules by 3 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Rainproof\",\"rulebname\":\"Neat\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"pending\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"26\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless client 1 won by autoplay",
+    "ok": true,
+    "detail": "score=655 clients=1 fails=0"
+  },
+  {
+    "name": "NEXT CLIENT starts endless client 2",
+    "ok": true,
+    "detail": "client=2"
+  },
+  {
+    "name": "endless level-complete interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"client\":\"2\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"1\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Rainproof\",\"rulebname\":\"Neat\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"28\",\"endp\":\"-\",\"dbg\":\"hit:26,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"client\":\"2\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"1\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Rainproof\",\"rulebname\":\"Neat\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"24\",\"endp\":\"-\",\"dbg\":\"hit:26,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "failed delivery 1 of 3 shows lose panel",
+    "ok": true,
+    "detail": "fails=1 screen=lose"
+  },
+  {
+    "name": "NEXT CLIENT after fail 1",
+    "ok": true,
+    "detail": "client=3 fails=1"
+  },
+  {
+    "name": "failed delivery 2 of 3 shows lose panel",
+    "ok": true,
+    "detail": "fails=2 screen=lose"
+  },
+  {
+    "name": "NEXT CLIENT after fail 2",
+    "ok": true,
+    "detail": "client=4 fails=2"
+  },
+  {
+    "name": "failed delivery 3 of 3 shows lose panel",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "endless ends after 3 failed deliveries (run over, fails 3)",
+    "ok": true,
+    "detail": "screen=lose fails=3"
+  },
+  {
+    "name": "NEW RUN restarts endless at client 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"pending\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"3\",\"clients\":\"1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"1\",\"picks\":\"26\",\"endp\":\"-\",\"dbg\":\"hit:25,ovl:true\"}"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"client\":\"1\",\"score\":\"-420\",\"rulea\":\"0\",\"ruleb\":\"0\",\"thresh\":\"14\",\"filled\":\"0\",\"worn\":\"0,0,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Dress the client for both rounds\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Formal\",\"rulebname\":\"Cool\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays (damp level, thresh 16)",
+    "ok": true,
+    "detail": "level=5 thresh=16 rules=Warm/Light"
+  },
+  {
+    "name": "level 5 won by autoplay",
+    "ok": true,
+    "detail": "score=545 rulea=16 ruleb=19"
+  },
+  {
+    "name": "win panel LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"5\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"545\",\"rulea\":\"16\",\"ruleb\":\"19\",\"thresh\":\"16\",\"filled\":\"5\",\"worn\":\"2,2,4,1,4\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"1\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Score 480 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"ruleaname\":\"Warm\",\"rulebname\":\"Light\",\"over\":\"1\",\"ovl\":\"0\",\"picks\":\"13\",\"endp\":\"-\",\"dbg\":\"hit:27,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"545\",\"rulea\":\"16\",\"ruleb\":\"19\",\"thresh\":\"16\",\"filled\":\"5\",\"worn\":\"2,2,4,1,4\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"1\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Score 480 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"ruleaname\":\"Warm\",\"rulebname\":\"Light\",\"over\":\"1\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before level 8 test",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"545\",\"rulea\":\"16\",\"ruleb\":\"19\",\"thresh\":\"16\",\"filled\":\"5\",\"worn\":\"2,2,4,1,4\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"1\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Score 480 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"ruleaname\":\"Warm\",\"rulebname\":\"Light\",\"over\":\"1\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 8 loads and plays (tight rail, thresh 17)",
+    "ok": true,
+    "detail": "level=8 thresh=17"
+  },
+  {
+    "name": "manual wear works on level 8 (bot off)",
+    "ok": true,
+    "detail": "filled=1 worn=0,2,0,0,0"
+  },
+  {
+    "name": "autoplay on before level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"8\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"-335\",\"rulea\":\"2\",\"ruleb\":\"5\",\"thresh\":\"17\",\"filled\":\"1\",\"worn\":\"0,2,0,0,0\",\"parcel\":\"left\",\"swap\":\"0\",\"deliverable\":\"0\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Score 500 or more\",\"missionok\":\"0\",\"stars\":\"0\",\"ruleaname\":\"Bold\",\"rulebname\":\"Calm\",\"over\":\"0\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 12 loads and plays",
+    "ok": true,
+    "detail": "level=12 thresh=17 rules=Grand/Simple"
+  },
+  {
+    "name": "level 12 won by autoplay",
+    "ok": true,
+    "detail": "score=515 rulea=17 ruleb=20 worn=3,4,3,2,3"
+  },
+  {
+    "name": "win panel LEVELS opens level select (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"12\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"515\",\"rulea\":\"17\",\"ruleb\":\"20\",\"thresh\":\"17\",\"filled\":\"5\",\"worn\":\"3,4,3,2,3\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"1\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Score 470 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"ruleaname\":\"Grand\",\"rulebname\":\"Simple\",\"over\":\"1\",\"ovl\":\"0\",\"picks\":\"13\",\"endp\":\"-\",\"dbg\":\"hit:22,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"client\":\"1\",\"score\":\"515\",\"rulea\":\"17\",\"ruleb\":\"20\",\"thresh\":\"17\",\"filled\":\"5\",\"worn\":\"3,4,3,2,3\",\"parcel\":\"hung\",\"swap\":\"0\",\"deliverable\":\"1\",\"fails\":\"0\",\"clients\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Score 470 or more\",\"missionok\":\"1\",\"stars\":\"3\",\"ruleaname\":\"Grand\",\"rulebname\":\"Simple\",\"over\":\"1\",\"ovl\":\"0\",\"picks\":\"5\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]
